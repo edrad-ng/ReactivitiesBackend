@@ -10,7 +10,7 @@ namespace Persistence
     {
         public static async Task SeedData(AppDbContext context)
         {
-            if (context.Acitivities.Any()) return;
+            if (context.Activities.Any()) return;
 
             var activities = new List<Activity>{
                 new() {
@@ -121,7 +121,7 @@ namespace Persistence
                 }
             };
 
-            await context.Acitivities.AddRangeAsync(activities);
+            await context.Activities.AddRangeAsync(activities);
 
             await context.SaveChangesAsync();
         }

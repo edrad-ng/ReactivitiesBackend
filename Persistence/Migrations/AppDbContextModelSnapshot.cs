@@ -56,7 +56,7 @@ namespace Persistence.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Acitivities");
+                    b.ToTable("Activities");
                 });
 #pragma warning restore 612, 618
         }
